@@ -1,0 +1,1 @@
+ALTER TYPE public.gallery_section ADD VALUE IF NOT EXISTS 'hero';
